@@ -1,5 +1,8 @@
 # Todo Fullstack Application
 
+<img width="695" height="415" alt="next-nest" src="https://github.com/user-attachments/assets/124b3117-c529-4d39-ab73-6f0a2ece2ca4" />
+
+
 A modern, full-stack todo application built with **Next.js** (frontend) and **NestJS** (backend), featuring a clean modular architecture, TypeScript, Tailwind CSS, and SQLite database.
 
 ![Next.js](https://img.shields.io/badge/Next.js-16.0-black?style=flat&logo=next.js)
